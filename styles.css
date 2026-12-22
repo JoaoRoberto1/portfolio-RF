@@ -468,6 +468,54 @@ button:focus-visible {
   font: 400 1.3125rem/1.5 var(--serif);
 }
 
+.footer-landscape {
+  position: relative;
+  height: clamp(18rem, 33.333vw, 32rem);
+  background: url("./assets/footer-coast.png") center bottom / cover no-repeat;
+}
+
+/* Une a tinta da ilustração ao azul sólido da base do rodapé. */
+.footer-landscape::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 4rem;
+  background: linear-gradient(transparent, var(--brand));
+  pointer-events: none;
+}
+
+.footer-ground {
+  background: var(--brand);
+  color: var(--paper-light);
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  min-height: 7rem;
+  padding-block: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.footer-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  min-height: 2.75rem;
+  text-decoration-thickness: 1px;
+}
+
+.footer-content a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.footer-content a:focus-visible {
+  outline-color: var(--paper-light);
+}
+
 @media (max-width: 63.9375rem) {
   .introduction-layout {
     grid-template-columns: minmax(0, 1fr);
@@ -588,7 +636,8 @@ button:focus-visible {
 @media (forced-colors: active) {
   body::before,
   .paper-ink::before,
-  .language-thumb {
+  .language-thumb,
+  .footer-landscape {
     display: none;
   }
 

@@ -24,11 +24,15 @@ não precisa instalar dependências nem executar um build.
   e as experiências na Angola Cables e na RBS Technology,
   incluindo logos em creme sobre azul com aspecto de tinta sobre papel.
   As superfícies claras continuam creme.
+- Rodapé com paisagem litorânea em azul, incluindo dunas, mar e farol,
+  acompanhado do nome de Roberto Felix e do link para o LinkedIn.
 
 O símbolo do cabeçalho está em `assets/felix-symbol-blue.png`; o favicon está
 em `assets/favicon.png`. Ambos vêm do site da Felix Technology, conforme solicitado.
 O retrato em `assets/roberto-felix-portrait.png` foi gerado a partir da foto
 fornecida por Roberto e aprovado pelo usuário.
+A paisagem em `assets/footer-coast.png` foi criada para este portfólio e aprovada
+pelo usuário.
 As fontes vêm do Google Fonts e suas licenças estão em `assets/fonts/`.
 Os textos, a logo e a ilustração pessoal da referência não foram incorporados.
 
@@ -42,8 +46,7 @@ o conteúdo permanece disponível em português e o seletor fica oculto.
 ## Próximas entregas
 
 1. Construir as demais seções, uma por vez,
-   conforme o conteúdo disponível. As demais áreas verdes da referência,
-   como o rodapé, também usarão o azul quando forem implementadas.
+   conforme o conteúdo disponível.
 2. Revisar o conjunto e preparar a publicação.
 
 A cada entrega: apresentar a prévia, ajustar com o usuário e aguardar antes de
