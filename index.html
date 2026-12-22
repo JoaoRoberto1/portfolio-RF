@@ -3,23 +3,31 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Roberto Felix, engenheiro de software na Angola Cables. Desenvolvimento full stack, aplicações corporativas, integração de sistemas e automação.">
-    <title>Roberto Felix — Engenheiro de software</title>
+    <meta name="description" data-i18n-content="metaDescription" content="Roberto Felix, engenheiro de software na Angola Cables. Desenvolvimento full stack, aplicações corporativas, integração de sistemas e automação.">
+    <title data-i18n="pageTitle">Roberto Felix — Engenheiro de software</title>
     <link rel="icon" href="./assets/favicon.png" type="image/png">
     <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <a class="skip-link" href="#conteudo" data-i18n="skipLink">Pular para o conteúdo</a>
 
     <header class="site-header">
       <div class="container header-content">
-        <a class="brand" href="./index.html" aria-label="Roberto Felix — início">
+        <a class="brand" href="./index.html" aria-label="Roberto Felix — início" data-i18n-aria-label="brandLabel">
           <img class="brand-mark" src="./assets/felix-symbol-blue.png" width="56" height="56" alt="">
         </a>
-        <nav class="navigation" aria-label="Navegação principal">
-          <a href="./index.html" aria-current="page">Início</a>
-          <a href="#sobre">Sobre</a>
-        </nav>
+        <div class="header-actions">
+          <nav class="navigation" aria-label="Navegação principal" data-i18n-aria-label="navigationLabel">
+            <a href="./index.html" aria-current="page" data-i18n="navHome">Início</a>
+            <a href="#sobre" data-i18n="navAbout">Sobre</a>
+          </nav>
+          <button type="button" class="language-switcher" data-language="pt" aria-label="Idioma atual: português. Mudar para inglês." data-i18n-aria-label="languageLabel" hidden>
+            <span class="language-thumb" aria-hidden="true"></span>
+            <span class="language-option" lang="pt-BR" aria-hidden="true">PT</span>
+            <span class="language-option" lang="en" aria-hidden="true">EN</span>
+          </button>
+        </div>
       </div>
     </header>
 
@@ -28,45 +36,45 @@
         <div class="container introduction-layout">
           <h1 class="name" id="nome">Roberto Felix<span class="accent">.</span></h1>
 
-          <p class="headline">Engenheiro de software na Angola Cables, com foco em aplicações corporativas e integração de sistemas.</p>
+          <p class="headline" data-i18n="headline">Engenheiro de software na Angola Cables, com foco em aplicações corporativas e integração de sistemas.</p>
 
           <figure class="portrait">
             <div class="portrait-placeholder" aria-hidden="true">
               <span>rf<span class="accent">.</span></span>
             </div>
-            <figcaption>Sua foto ou ilustração</figcaption>
+            <figcaption data-i18n="portraitCaption">Sua foto ou ilustração</figcaption>
           </figure>
 
           <div class="biography" id="sobre">
-            <p>Atuo do frontend ao backend, transformando necessidades do negócio em aplicações, APIs e integrações que apoiam o dia a dia das empresas.</p>
-            <p>Valorizo código bem estruturado e soluções fáceis de manter. Trabalho com TypeScript, Node.js, React, Angular e Laravel, da análise de requisitos à entrega.</p>
-            <p>Curso Análise e Desenvolvimento de Sistemas na Universidade de Fortaleza (UNIFOR). Tenho interesse especial em arquitetura de software e automação.</p>
+            <p data-i18n="bioWork">Atuo do frontend ao backend, transformando necessidades do negócio em aplicações, APIs e integrações que apoiam o dia a dia das empresas.</p>
+            <p data-i18n="bioApproach">Valorizo código bem estruturado e soluções fáceis de manter. Trabalho com TypeScript, Node.js, React, Angular e Laravel, da análise de requisitos à entrega.</p>
+            <p data-i18n="bioEducation">Curso Análise e Desenvolvimento de Sistemas na Universidade de Fortaleza (UNIFOR). Tenho interesse especial em arquitetura de software e automação.</p>
           </div>
         </div>
       </section>
 
       <section class="trajectory paper-ink" aria-labelledby="trajetoria-titulo">
         <div class="container trajectory-layout">
-          <h2 id="trajetoria-titulo">Trajetória.</h2>
+          <h2 id="trajetoria-titulo" data-i18n="experienceHeading">Trajetória.</h2>
           <ol class="experience-list" role="list">
             <li class="experience-entry">
               <p class="experience-period">
-                <time datetime="2026-09">set. de 2026</time> – atual
+                <time datetime="2026-09" data-i18n="dateSeptember2026">set. de 2026</time> – <span data-i18n="datePresent">atual</span>
               </p>
               <div class="experience-details">
                 <h3><img class="experience-logo experience-logo--angola" src="./assets/angola-cables-paper.png" width="1254" height="1254" alt="Angola Cables"></h3>
-                <p class="experience-role">Software Engineer</p>
-                <p class="experience-description">Desenvolvo aplicações corporativas e integro sistemas que apoiam as operações da empresa. Também automatizo processos e trabalho em melhorias de desempenho, segurança e experiência de uso.</p>
+                <p class="experience-role" data-i18n="angolaRole">Engenheiro de software</p>
+                <p class="experience-description" data-i18n="angolaDescription">Desenvolvo aplicações corporativas e integro sistemas que apoiam as operações da empresa. Também automatizo processos e trabalho em melhorias de desempenho, segurança e experiência de uso.</p>
               </div>
             </li>
             <li class="experience-entry">
               <p class="experience-period">
-                <time datetime="2025-08">ago. de 2025</time> – <time datetime="2026-09">set. de 2026</time>
+                <time datetime="2025-08" data-i18n="dateAugust2025">ago. de 2025</time> – <time datetime="2026-09" data-i18n="dateSeptember2026">set. de 2026</time>
               </p>
               <div class="experience-details">
                 <h3><img class="experience-logo" src="./assets/rbs-technology-paper.png" width="1536" height="1024" alt="RBS Technology"></h3>
-                <p class="experience-role">Full Stack Developer</p>
-                <p class="experience-description">Desenvolvi e evoluí aplicações web corporativas, atuando no frontend e no backend. Trabalhei na integração de APIs e em melhorias de desempenho e experiência do usuário.</p>
+                <p class="experience-role" data-i18n="rbsRole">Desenvolvedor full stack</p>
+                <p class="experience-description" data-i18n="rbsDescription">Desenvolvi e evoluí aplicações web corporativas, atuando no frontend e no backend. Trabalhei na integração de APIs e em melhorias de desempenho e experiência do usuário.</p>
               </div>
             </li>
           </ol>
