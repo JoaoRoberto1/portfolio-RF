@@ -12,7 +12,7 @@
       navHome: "Início",
       navAbout: "Sobre",
       headline: "Engenheiro de software na Angola Cables, com foco em aplicações corporativas e integração de sistemas.",
-      portraitCaption: "Sua foto ou ilustração",
+      portraitAlt: "Retrato ilustrado de Roberto Felix com blazer azul.",
       bioWork: "Atuo do frontend ao backend, transformando necessidades do negócio em aplicações, APIs e integrações que apoiam o dia a dia das empresas.",
       bioApproach: "Valorizo código bem estruturado e soluções fáceis de manter. Trabalho com TypeScript, Node.js, React, Angular e Laravel, da análise de requisitos à entrega.",
       bioEducation: "Curso Análise e Desenvolvimento de Sistemas na Universidade de Fortaleza (UNIFOR). Tenho interesse especial em arquitetura de software e automação.",
@@ -35,7 +35,7 @@
       navHome: "Home",
       navAbout: "About",
       headline: "Software engineer at Angola Cables, focused on enterprise applications and systems integration.",
-      portraitCaption: "Your photo or illustration",
+      portraitAlt: "Illustrated portrait of Roberto Felix wearing a blue blazer.",
       bioWork: "I work across frontend and backend development, turning business needs into applications, APIs, and integrations that support day-to-day operations.",
       bioApproach: "I value well-structured code and maintainable solutions. I work with TypeScript, Node.js, React, Angular, and Laravel, from requirements analysis through delivery.",
       bioEducation: "I'm studying Systems Analysis and Development at the University of Fortaleza (UNIFOR), with a particular interest in software architecture and automation.",
@@ -56,6 +56,7 @@
   const textElements = document.querySelectorAll("[data-i18n]");
   const labelElements = document.querySelectorAll("[data-i18n-aria-label]");
   const contentElements = document.querySelectorAll("[data-i18n-content]");
+  const imageElements = document.querySelectorAll("[data-i18n-alt]");
 
   function applyLanguage(language) {
     const selected = language === "en" ? "en" : "pt";
@@ -70,6 +71,9 @@
     });
     contentElements.forEach(element => {
       element.setAttribute("content", content[element.dataset.i18nContent]);
+    });
+    imageElements.forEach(element => {
+      element.setAttribute("alt", content[element.dataset.i18nAlt]);
     });
     switcher.dataset.language = selected;
   }

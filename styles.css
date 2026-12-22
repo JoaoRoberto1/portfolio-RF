@@ -319,29 +319,12 @@ button:focus-visible {
   align-self: center;
   justify-self: center;
   width: min(100%, 27.5rem);
-  padding-inline: 1.5rem;
-  text-align: center;
 }
 
-.portrait-placeholder {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 4 / 5;
-  border: 1px solid color-mix(in srgb, var(--brand) 22%, transparent);
-  border-radius: 48% 48% 44% 44%;
-  background: radial-gradient(ellipse at 50% 45%, color-mix(in srgb, var(--brand) 10%, transparent), transparent 72%);
-}
-
-.portrait-placeholder > span {
-  color: var(--brand);
-  font: 400 clamp(7rem, 12vw, 10rem)/1 var(--serif);
-  letter-spacing: -0.07em;
-}
-
-.portrait figcaption {
-  margin-top: 1.25rem;
-  color: var(--muted);
-  font-size: 0.875rem;
+.portrait-image {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 /* Pigmento azul sobre papel, com granulação estática e bordas irregulares. */
@@ -573,7 +556,6 @@ button:focus-visible {
     display: none;
   }
 
-  .portrait-placeholder,
   .experience-entry {
     border-color: CanvasText;
   }

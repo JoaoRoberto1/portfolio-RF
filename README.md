@@ -17,7 +17,7 @@ não precisa instalar dependências nem executar um build.
 - Fundo com textura discreta e tipografia Newsreader / Instrument Sans.
 - Apresentação em duas colunas no desktop e uma coluna no celular.
 - Nome, área de atuação e apresentação de Roberto Felix.
-- Espaço reservado para a foto ou ilustração pessoal.
+- Ilustração de Roberto Felix com textura de guache e fundo transparente.
 - Azul `#002846` da [Felix Technology](https://www.felixtechnology.com.br/),
   definido em `--brand`, no início de `styles.css`.
 - Trajetória com as experiências na Angola Cables e na RBS Technology,
@@ -26,6 +26,8 @@ não precisa instalar dependências nem executar um build.
 
 O símbolo do cabeçalho está em `assets/felix-symbol-blue.png`; o favicon está
 em `assets/favicon.png`. Ambos vêm do site da Felix Technology, conforme solicitado.
+O retrato em `assets/roberto-felix-portrait.png` foi gerado a partir da foto
+fornecida por Roberto e aprovado pelo usuário.
 As fontes vêm do Google Fonts e suas licenças estão em `assets/fonts/`.
 Os textos, a logo e a ilustração pessoal da referência não foram incorporados.
 
@@ -38,11 +40,10 @@ o conteúdo permanece disponível em português e o seletor fica oculto.
 
 ## Próximas entregas
 
-1. Escolher a foto ou ilustração pessoal.
-2. Construir as demais seções, uma por vez,
+1. Construir as demais seções, uma por vez,
    conforme o conteúdo disponível. As demais áreas verdes da referência,
    como o rodapé, também usarão o azul quando forem implementadas.
-3. Revisar o conjunto e preparar a publicação.
+2. Revisar o conjunto e preparar a publicação.
 
 A cada entrega: apresentar a prévia, ajustar com o usuário e aguardar antes de
 avançar. O fluxo de commits e pushes, sempre mediante pedido explícito do usuário,
