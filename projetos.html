@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" data-i18n-content="projectsMetaDescription" content="Conheça o NexoDesk e os projetos de Roberto Felix. Interfaces, aplicações web e experiências em desenvolvimento.">
+    <title data-i18n="projectsPageTitle">Projetos — Roberto Felix</title>
+    <link rel="icon" href="./assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./projects.css">
+    <script src="./script.js" defer></script>
+  </head>
+  <body class="projects-page">
+    <a class="skip-link" href="#conteudo" data-i18n="skipLink">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="./index.html" aria-label="Roberto Felix — início" data-i18n-aria-label="brandLabel">
+          <img class="brand-mark" src="./assets/felix-symbol-blue.png" width="56" height="56" alt="">
+        </a>
+        <div class="header-actions">
+          <nav class="navigation" aria-label="Navegação principal" data-i18n-aria-label="navigationLabel">
+            <a href="./index.html" data-i18n="navHome">Início</a>
+            <a href="./index.html#sobre" data-i18n="navAbout">Sobre</a>
+            <a href="./projetos.html" aria-current="page" data-i18n="navProjects">Projetos</a>
+          </nav>
+          <button type="button" class="language-switcher" data-language="pt" aria-label="Idioma atual: português. Mudar para inglês." data-i18n-aria-label="languageLabel" hidden>
+            <span class="language-thumb" aria-hidden="true"></span>
+            <span class="language-option" lang="pt-BR" aria-hidden="true">PT</span>
+            <span class="language-option" lang="en" aria-hidden="true">EN</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo" tabindex="-1" class="container project-main">
+      <header class="projects-heading">
+        <p class="project-eyebrow" data-i18n="projectsEyebrow">Da ideia à interface</p>
+        <h1 data-i18n="projectsTitle">Projetos.</h1>
+        <p data-i18n="projectsIntro">Aplicações que venho construindo e aprimorando.</p>
+      </header>
+
+      <article class="project-entry" id="nexodesk" aria-labelledby="nexodesk-title">
+        <aside class="project-meta" aria-label="Informações do projeto" data-i18n-aria-label="projectMetaLabel">
+          <span class="project-monogram" aria-hidden="true">N</span>
+          <dl>
+            <div><dt data-i18n="projectYearLabel">Ano</dt><dd>2026</dd></div>
+            <div><dt data-i18n="projectStatusLabel">Status</dt><dd data-i18n="projectStatus">Em evolução</dd></div>
+            <div><dt data-i18n="projectStackLabel">Tecnologias</dt><dd>Next.js, React, TypeScript, Tailwind CSS, SQLite</dd></div>
+            <div><dt data-i18n="projectSourceLabel">Código-fonte</dt><dd><a href="https://github.com/JoaoRoberto1/nexodesk">GitHub / nexodesk</a></dd></div>
+          </dl>
+        </aside>
+
+        <div class="project-content">
+          <header class="project-title">
+            <p class="project-eyebrow" data-i18n="projectCategory">Aplicação web · Full stack</p>
+            <h2 id="nexodesk-title">NexoDesk<span class="accent">.</span></h2>
+            <p class="project-deck" data-i18n="projectTagline">Atendimento organizado, do pedido à solução.</p>
+          </header>
+
+          <div class="project-presentation">
+            <div class="project-gallery" data-gallery>
+              <figure>
+                <a class="gallery-stage" href="./assets/projects/nexodesk/dashboard-light.webp" data-gallery-open aria-label="Ampliar captura de tela" data-i18n-aria-label="galleryExpand">
+                  <img data-gallery-image src="./assets/projects/nexodesk/dashboard-light.webp" width="1600" height="1000" alt="Painel do NexoDesk no tema claro, com indicadores e gráficos de atendimento." data-i18n-alt="screenLightAlt" fetchpriority="high">
+                  <span class="gallery-expand" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span data-i18n="galleryExpandShort">Ampliar</span></span>
+                </a>
+                <figcaption class="gallery-caption" data-gallery-caption data-i18n="screenLight">Painel · Tema claro</figcaption>
+              </figure>
+              <div class="gallery-thumbnails" role="group" aria-label="Capturas do NexoDesk" data-i18n-aria-label="galleryLabel">
+                <a href="./assets/projects/nexodesk/dashboard-light.webp" data-gallery-thumbnail data-caption="screenLight" data-alt="screenLightAlt" aria-current="true" aria-label="Painel · Tema claro" data-i18n-aria-label="screenLight"><img src="./assets/projects/nexodesk/dashboard-light.webp" width="1600" height="1000" alt="" loading="lazy"></a>
+                <a href="./assets/projects/nexodesk/dashboard-dark.webp" data-gallery-thumbnail data-caption="screenDark" data-alt="screenDarkAlt" aria-label="Painel · Tema escuro" data-i18n-aria-label="screenDark"><img src="./assets/projects/nexodesk/dashboard-dark.webp" width="1600" height="1000" alt="" loading="lazy"></a>
+                <a href="./assets/projects/nexodesk/ticket-detail.webp" data-gallery-thumbnail data-caption="screenTicket" data-alt="screenTicketAlt" aria-label="Chamado · Histórico de atendimento" data-i18n-aria-label="screenTicket"><img src="./assets/projects/nexodesk/ticket-detail.webp" width="1600" height="1000" alt="" loading="lazy"></a>
+                <a href="./assets/projects/nexodesk/public-home.webp" data-gallery-thumbnail data-caption="screenHome" data-alt="screenHomeAlt" aria-label="Central · Abertura e acompanhamento" data-i18n-aria-label="screenHome"><img src="./assets/projects/nexodesk/public-home.webp" width="1600" height="1000" alt="" loading="lazy"></a>
+                <a href="./assets/projects/nexodesk/public-mobile.webp" data-gallery-thumbnail data-caption="screenMobile" data-alt="screenMobileAlt" aria-label="Central · Versão mobile" data-i18n-aria-label="screenMobile"><img src="./assets/projects/nexodesk/public-mobile.webp" width="390" height="844" alt="" loading="lazy"></a>
+              </div>
+              <p class="gallery-note" data-i18n="galleryDemoNote">Capturas da aplicação com dados fictícios de demonstração.</p>
+            </div>
+
+            <div class="project-story">
+              <p class="project-story-intro" data-i18n="projectSummary">Uma central para abrir, acompanhar e gerenciar chamados. Painel com indicadores, histórico de atendimento e uma experiência em português e inglês.</p>
+              <ul class="project-features">
+                <li><h3 data-i18n="featureTrackingTitle">Do pedido à resolução</h3><p data-i18n="featureTrackingText">Acompanhamento por matrícula, responsáveis, prazos e conversas reunidos em cada chamado.</p></li>
+                <li><h3 data-i18n="featureDashboardTitle">Uma visão da operação</h3><p data-i18n="featureDashboardText">Indicadores por situação, área e unidade, com filtros para explorar os atendimentos.</p></li>
+                <li><h3 data-i18n="featureInterfaceTitle">Uma interface, mais escolhas</h3><p data-i18n="featureInterfaceText">Temas claro e escuro, português e inglês e controles com movimento elástico.</p></li>
+                <li><h3 data-i18n="featureServiceTitle">Detalhes que ficam registrados</h3><p data-i18n="featureServiceText">Anexos, peças e serviços associados ao atendimento, além de ordens de serviço em PDF.</p></li>
+              </ul>
+            </div>
+          </div>
+
+          <section class="project-contribution" aria-labelledby="contribution-title">
+            <h3 id="contribution-title" data-i18n="contributionTitle">O que trabalhei aqui</h3>
+            <p data-i18n="contributionText">Personalizei a central de atendimento, refinei os temas para melhorar a leitura e adicionei os controles de idioma e aparência. Também preparei cenários de demonstração para explorar os fluxos e apresentar o sistema.</p>
+          </section>
+        </div>
+      </article>
+      <a class="project-back" href="./index.html#projetos-titulo" data-i18n="backToPortfolio">Voltar ao portfólio</a>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-landscape" aria-hidden="true"></div>
+      <div class="footer-ground"><div class="container footer-content">
+        <p>Roberto Felix</p><span aria-hidden="true">·</span>
+        <nav aria-label="Contato" data-i18n-aria-label="footerNavigationLabel"><a href="https://www.linkedin.com/in/joaorobertof/">LinkedIn <span aria-hidden="true">↗</span></a></nav>
+      </div></div>
+    </footer>
+
+    <dialog class="gallery-viewer" aria-labelledby="viewer-caption">
+      <div class="viewer-toolbar">
+        <p>NexoDesk</p>
+        <button type="button" class="viewer-close" data-gallery-close aria-label="Fechar imagem ampliada" data-i18n-aria-label="galleryClose"><span data-i18n="galleryCloseShort">Fechar</span><span aria-hidden="true">×</span></button>
+      </div>
+      <img class="viewer-image" data-gallery-full src="./assets/projects/nexodesk/dashboard-light.webp" width="1600" height="1000" alt="Painel do NexoDesk no tema claro, com indicadores e gráficos de atendimento." data-i18n-alt="screenLightAlt" loading="lazy">
+      <div class="viewer-bottom">
+        <button type="button" data-gallery-prev aria-label="Captura anterior" data-i18n-aria-label="galleryPrevious"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+        <p id="viewer-caption" data-gallery-viewer-caption data-i18n="screenLight" aria-live="polite">Painel · Tema claro</p>
+        <button type="button" data-gallery-next aria-label="Próxima captura" data-i18n-aria-label="galleryNext"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+      </div>
+    </dialog>
+  </body>
+</html>
