@@ -61,6 +61,7 @@ body {
 
 h1,
 h2,
+h3,
 p,
 figure {
   margin: 0;
@@ -266,7 +267,7 @@ a:focus-visible {
 .trajectory-layout {
   display: grid;
   grid-template-columns: 17.5rem minmax(0, 1fr);
-  align-items: center;
+  align-items: start;
   gap: 4rem;
   min-height: 8rem;
 }
@@ -276,11 +277,62 @@ a:focus-visible {
   letter-spacing: -0.04em;
 }
 
-.trajectory-placeholder {
-  max-width: 42ch;
-  padding-block: 1.5rem;
+.experience-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-entry {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 2rem;
   padding-left: 1.75rem;
   border-left: 1px solid color-mix(in srgb, var(--paper) 55%, transparent);
+}
+
+.experience-period {
+  position: relative;
+  padding-top: 0.5rem;
+  color: var(--paper);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.experience-period::before {
+  content: "";
+  position: absolute;
+  top: 1.2rem;
+  left: -1.75rem;
+  width: 0.65rem;
+  height: 1px;
+  background: currentColor;
+}
+
+.experience-period time {
+  white-space: nowrap;
+}
+
+.experience-details h3 {
+  font: 400 2.25rem/1.2 var(--serif);
+  letter-spacing: -0.03em;
+}
+
+.experience-logo {
+  display: block;
+  width: 10rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.experience-role {
+  margin-top: 0.75rem;
+  color: var(--paper);
+}
+
+.experience-description {
+  max-width: 60ch;
+  margin-top: 1rem;
   font: 400 1.3125rem/1.5 var(--serif);
 }
 
@@ -349,7 +401,28 @@ a:focus-visible {
     font-size: 2.625rem;
   }
 
-  .trajectory-placeholder {
+  .experience-entry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .experience-period {
+    padding-top: 0;
+  }
+
+  .experience-period::before {
+    top: 0.7rem;
+  }
+
+  .experience-details h3 {
+    font-size: 1.875rem;
+  }
+
+  .experience-logo {
+    width: 9rem;
+  }
+
+  .experience-description {
     font-size: 1.25rem;
   }
 }
@@ -361,7 +434,7 @@ a:focus-visible {
   }
 
   .portrait-placeholder,
-  .trajectory-placeholder {
+  .experience-entry {
     border-color: CanvasText;
   }
 }
