@@ -291,6 +291,10 @@ a:focus-visible {
   border-left: 1px solid color-mix(in srgb, var(--paper) 55%, transparent);
 }
 
+.experience-entry:not(:last-child) {
+  padding-bottom: 3rem;
+}
+
 .experience-period {
   position: relative;
   padding-top: 0.5rem;
@@ -323,6 +327,10 @@ a:focus-visible {
   width: 10rem;
   max-width: 100%;
   height: auto;
+}
+
+.experience-logo--angola {
+  width: 8.5rem;
 }
 
 .experience-role {
@@ -420,6 +428,10 @@ a:focus-visible {
 
   .experience-logo {
     width: 9rem;
+  }
+
+  .experience-logo--angola {
+    width: 8rem;
   }
 
   .experience-description {
