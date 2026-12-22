@@ -20,7 +20,8 @@ não precisa instalar dependências nem executar um build.
 - Ilustração de Roberto Felix com textura de guache e fundo transparente.
 - Azul `#002846` da [Felix Technology](https://www.felixtechnology.com.br/),
   definido em `--brand`, no início de `styles.css`.
-- Trajetória com as experiências na Angola Cables e na RBS Technology,
+- Seção "Meu trabalho / Desde 2024." com resumo profissional, link para o LinkedIn
+  e as experiências na Angola Cables e na RBS Technology,
   incluindo logos em creme sobre azul com aspecto de tinta sobre papel.
   As superfícies claras continuam creme.
 
