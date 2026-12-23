@@ -315,16 +315,123 @@ button:focus-visible {
 }
 
 .portrait {
+  --social-size: clamp(2.75rem, 3.6vw, 3rem);
+  position: relative;
+  isolation: isolate;
   grid-area: portrait;
   align-self: center;
   justify-self: center;
   width: min(100%, 27.5rem);
 }
 
+.portrait::before,
+.portrait::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  border: 1px solid color-mix(in srgb, var(--brand) 19%, transparent);
+  border-radius: 50%;
+  clip-path: polygon(57% 0, 100% 0, 100% 100%, 57% 100%);
+}
+
+.portrait::before {
+  inset: 5% 5.5% 3% -9%;
+}
+
+.portrait::after {
+  inset: 0 0 -2% -13%;
+  border-color: color-mix(in srgb, var(--brand) 9%, transparent);
+}
+
 .portrait-image {
   display: block;
-  width: 100%;
+  width: 84%;
   height: auto;
+}
+
+.social-arc {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.social-link {
+  position: absolute;
+  top: var(--social-y);
+  left: min(var(--social-x), calc(100% - var(--social-size) / 2));
+  display: grid;
+  place-items: center;
+  width: var(--social-size);
+  height: var(--social-size);
+  border: 1px solid color-mix(in srgb, var(--brand) 42%, transparent);
+  border-radius: 50%;
+  background: var(--paper-light) url("./assets/paper-grain.svg");
+  color: var(--brand);
+  text-decoration: none;
+  transform: translate(-50%, -50%);
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.social-link--linkedin {
+  --social-x: 76%;
+  --social-y: 16%;
+}
+
+.social-link--github {
+  --social-x: 91.4%;
+  --social-y: 35.3%;
+}
+
+.social-link--whatsapp {
+  --social-x: 93%;
+  --social-y: 62.1%;
+}
+
+.social-link--email {
+  --social-x: 80%;
+  --social-y: 83%;
+}
+
+.social-link svg {
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+.social-link:is(:hover, :focus-visible) {
+  z-index: 1;
+  border-color: var(--brand);
+  background-color: var(--brand);
+  color: var(--paper-light);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--brand) 8%, transparent);
+}
+
+.social-tooltip {
+  position: absolute;
+  right: calc(100% + 0.75rem);
+  top: 50%;
+  padding: 0.4rem 0.625rem;
+  border: 1px solid color-mix(in srgb, var(--paper-light) 20%, transparent);
+  border-radius: 0.3rem;
+  background: var(--brand);
+  color: var(--paper-light);
+  font: 500 0.875rem/1.4 var(--sans);
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(0.25rem, -50%);
+  transition: opacity 160ms ease, transform 160ms ease, visibility 160ms ease;
+  pointer-events: none;
+}
+
+.social-link:is(:hover, :focus-visible) .social-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(0, -50%);
 }
 
 /* Pigmento azul sobre papel, com granulação estática e bordas irregulares. */
@@ -523,7 +630,7 @@ button:focus-visible {
   }
 
   .portrait {
-    width: min(100%, 20rem);
+    width: min(100%, 23rem);
     margin-top: 2rem;
   }
 
@@ -622,6 +729,8 @@ button:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .social-link,
+  .social-tooltip,
   .language-switcher[data-animated] .language-thumb,
   .language-option {
     transition: none;
@@ -634,6 +743,8 @@ button:focus-visible {
 }
 
 @media (forced-colors: active) {
+  .portrait::before,
+  .portrait::after,
   body::before,
   .paper-ink::before,
   .language-thumb,
@@ -647,6 +758,23 @@ button:focus-visible {
 
   .language-switcher {
     border-color: ButtonText;
+  }
+
+  .social-link {
+    border-color: LinkText;
+    background: Canvas;
+    color: LinkText;
+  }
+
+  .social-link:is(:hover, :focus-visible) {
+    border-color: Highlight;
+    color: Highlight;
+  }
+
+  .social-tooltip {
+    border-color: CanvasText;
+    background: Canvas;
+    color: CanvasText;
   }
 
   .language-switcher[data-language="pt"] .language-option[lang="pt-BR"],

@@ -18,6 +18,9 @@ não precisa instalar dependências nem executar um build.
 - Apresentação em duas colunas no desktop e uma coluna no celular.
 - Nome, área de atuação e apresentação de Roberto Felix.
 - Ilustração de Roberto Felix com textura de guache e fundo transparente.
+- Arco de contato ao lado do retrato, com LinkedIn, GitHub, WhatsApp e e-mail,
+  ícones em SVG, rótulos em PT/EN e navegação por teclado. Os links externos
+  abrem em nova aba; o e-mail abre o aplicativo de correio configurado.
 - Azul `#002846` da [Felix Technology](https://www.felixtechnology.com.br/),
   definido em `--brand`, no início de `styles.css`.
 - Seção "Meu trabalho / Desde 2024." com resumo profissional, link para o LinkedIn
