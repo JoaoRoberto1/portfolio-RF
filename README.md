@@ -78,6 +78,9 @@ aproximadamente 480 KB e também funcionam sem o servidor da Vitrine.
 A Vitrine aparece em `projetos.html#vitrine`, com textos e informações de
 acessibilidade em português e inglês. A apresentação identifica o projeto como
 demonstração frontend, com persistência local e checkout simulado.
+Os destaques técnicos incluem JavaScript em ES Modules, Web Storage,
+sincronização entre abas e 67 testes automatizados com `node:test`. Node.js
+aparece como ferramenta de testes; não é apresentado como backend da loja.
 
 A inclusão foi conferida no Chromium em português e inglês, de 320 a 1920 pixels.
 Foram verificados links, carregamento das imagens, galerias independentes,

@@ -100,7 +100,8 @@
           <dl>
             <div><dt data-i18n="projectYearLabel">Ano</dt><dd>2026</dd></div>
             <div><dt data-i18n="projectStatusLabel">Status</dt><dd data-i18n="vitrineStatus">Demo funcional</dd></div>
-            <div><dt data-i18n="projectStackLabel">Tecnologias</dt><dd>HTML, CSS, JavaScript</dd></div>
+            <div><dt data-i18n="projectStackLabel">Tecnologias</dt><dd data-i18n="vitrineStackSummary">JavaScript modular · Web Storage · Testes com Node.js</dd></div>
+            <div><dt data-i18n="vitrineTestingLabel">Testes</dt><dd data-i18n="vitrineTestingStack">67 testes automatizados com Node.js (node:test)</dd></div>
             <div><dt data-i18n="projectSourceLabel">Código-fonte</dt><dd><a href="https://github.com/JoaoRoberto1/vitrine">GitHub / vitrine</a></dd></div>
           </dl>
         </aside>
@@ -133,19 +134,19 @@
             </div>
 
             <div class="project-story">
-              <p class="project-story-intro" data-i18n="vitrineSummary">Uma loja de moda com catálogo, carrinho e checkout demonstrativo. Nos bastidores, um painel para editar peças e acompanhar pedidos.</p>
+              <p class="project-story-intro" data-i18n="vitrineSummary">E-commerce com painel administrativo, catálogo e checkout demonstrativo. Estado sincronizado entre abas e regras de negócio verificadas por 67 testes automatizados.</p>
               <ul class="project-features">
-                <li><h3 data-i18n="vitrineShoppingTitle">Da escolha ao pedido</h3><p data-i18n="vitrineShoppingText">Busca e filtros, escolha de cor e tamanho, carrinho persistente e uma finalização que simula entrega e pagamento.</p></li>
-                <li><h3 data-i18n="vitrineCatalogTitle">Os bastidores da coleção</h3><p data-i18n="vitrineCatalogText">Edição de nomes, descrições, preços e visibilidade das peças, com alterações refletidas na loja.</p></li>
-                <li><h3 data-i18n="vitrineOrdersTitle">Uma visão do movimento</h3><p data-i18n="vitrineOrdersText">Indicadores, gráfico de vendas simuladas e acompanhamento dos pedidos, preservando os valores de cada compra demonstrativa.</p></li>
-                <li><h3 data-i18n="vitrineInterfaceTitle">Do desktop ao celular</h3><p data-i18n="vitrineInterfaceText">Fotografia em destaque, composição editorial e interfaces adaptadas para explorar a coleção em diferentes telas.</p></li>
+                <li><h3 data-i18n="vitrineShoppingTitle">Regras de compra</h3><p data-i18n="vitrineShoppingText">Carrinho por cor e tamanho, totais em centavos e validações de checkout. Alterações na seleção durante a revisão exigem nova conferência antes de confirmar o pedido.</p></li>
+                <li><h3 data-i18n="vitrineCatalogTitle">Gestão sincronizada</h3><p data-i18n="vitrineCatalogText">Edições no painel atualizam a loja e o carrinho entre abas. A persistência usa Web Storage, com validação dos dados salvos e alternativa em memória quando o armazenamento falha.</p></li>
+                <li><h3 data-i18n="vitrineOrdersTitle">Histórico consistente</h3><p data-i18n="vitrineOrdersText">Transições de status validadas e pedidos que preservam nomes e preços originais, mesmo após editar o catálogo. Indicadores e gráfico ajudam a acompanhar a operação simulada.</p></li>
+                <li><h3 data-i18n="vitrineTestingTitle">Testes automatizados</h3><p data-i18n="vitrineTestingText">67 testes de catálogo, carrinho, checkout e pedidos, incluindo dados inválidos, armazenamento bloqueado e sincronização entre abas.</p></li>
               </ul>
             </div>
           </div>
 
           <section class="project-contribution" aria-labelledby="vitrine-contribution-title">
             <h3 id="vitrine-contribution-title" data-i18n="contributionTitle">O que trabalhei aqui</h3>
-            <p data-i18n="vitrineContribution">Desenvolvi a experiência de compra e o painel administrativo, conectando catálogo, carrinho e pedidos. Trabalhei na persistência local, nas validações e na adaptação das interfaces para diferentes telas.</p>
+            <p data-i18n="vitrineContribution">Separei as regras de negócio da interface em módulos JavaScript, conectei loja e painel e tratei falhas de armazenamento. Validei os fluxos com testes automatizados e revisão no navegador, do desktop ao celular.</p>
           </section>
         </div>
       </article>
