@@ -14,7 +14,8 @@
       navAbout: "Sobre",
       navProjects: "Projetos",
       projectsPageTitle: "Projetos — Roberto Felix",
-      projectsMetaDescription: "Conheça o NexoDesk e os projetos de Roberto Felix. Interfaces, aplicações web e experiências em desenvolvimento.",
+      projectsMetaDescription: "Conheça o NexoDesk e a Vitrine, projetos de Roberto Felix. Atendimento, comércio eletrônico e painéis de gestão.",
+      projectsNavigation: "Explorar projetos",
       projectsEyebrow: "Da ideia à interface",
       projectsTitle: "Projetos.",
       projectsIntro: "Aplicações que venho construindo e aprimorando.",
@@ -57,6 +58,34 @@
       featureServiceText: "Anexos, peças e serviços associados ao atendimento, além de ordens de serviço em PDF.",
       contributionTitle: "O que trabalhei aqui",
       contributionText: "Personalizei a central de atendimento, refinei os temas para melhorar a leitura e adicionei os controles de idioma e aparência. Também preparei cenários de demonstração para explorar os fluxos e apresentar o sistema.",
+      vitrineCategory: "Loja virtual · Frontend",
+      vitrineTagline: "Da primeira escolha aos bastidores da loja.",
+      vitrineSummary: "Uma loja de moda com catálogo, carrinho e checkout demonstrativo. Nos bastidores, um painel para editar peças e acompanhar pedidos.",
+      vitrineDiscoverLabel: "Conheça o projeto Vitrine",
+      vitrineStatus: "Demo funcional",
+      vitrineGalleryLabel: "Capturas da Vitrine",
+      vitrineDemoNote: "Capturas reais da demonstração, com dados fictícios e sem compras ou cobranças reais.",
+      vitrineScreenAdmin: "Gestão · Visão geral",
+      vitrineScreenStore: "Loja · Coleção Essenciais",
+      vitrineScreenProduct: "Produto · Cores e tamanhos",
+      vitrineScreenCheckout: "Checkout · Pedido demonstrativo",
+      vitrineScreenOrder: "Gestão · Detalhes do pedido",
+      vitrineScreenMobile: "Loja · Versão mobile",
+      vitrineScreenAdminAlt: "Painel administrativo da Vitrine, com receita simulada, indicadores e gráfico de vendas.",
+      vitrineScreenStoreAlt: "Página inicial da Vitrine, com campanha de moda e apresentação da coleção Essenciais.",
+      vitrineScreenProductAlt: "Detalhes da Camisa Linho Essencial na Vitrine, com foto oliva e opções de cor e tamanho.",
+      vitrineScreenCheckoutAlt: "Checkout da Vitrine com dados fictícios de contato e entrega e resumo das peças escolhidas.",
+      vitrineScreenOrderAlt: "Lista de pedidos da Vitrine com os detalhes de um pedido de exemplo abertos, incluindo peças, valores e status.",
+      vitrineScreenMobileAlt: "Página inicial da Vitrine em uma tela de celular, com fotografia de campanha e apresentação da coleção.",
+      vitrineShoppingTitle: "Da escolha ao pedido",
+      vitrineShoppingText: "Busca e filtros, escolha de cor e tamanho, carrinho persistente e uma finalização que simula entrega e pagamento.",
+      vitrineCatalogTitle: "Os bastidores da coleção",
+      vitrineCatalogText: "Edição de nomes, descrições, preços e visibilidade das peças, com alterações refletidas na loja.",
+      vitrineOrdersTitle: "Uma visão do movimento",
+      vitrineOrdersText: "Indicadores, gráfico de vendas simuladas e acompanhamento dos pedidos, preservando os valores de cada compra demonstrativa.",
+      vitrineInterfaceTitle: "Do desktop ao celular",
+      vitrineInterfaceText: "Fotografia em destaque, composição editorial e interfaces adaptadas para explorar a coleção em diferentes telas.",
+      vitrineContribution: "Desenvolvi a experiência de compra e o painel administrativo, conectando catálogo, carrinho e pedidos. Trabalhei na persistência local, nas validações e na adaptação das interfaces para diferentes telas.",
       backToPortfolio: "Voltar ao portfólio",
       headline: "Engenheiro de software na Angola Cables, com foco em aplicações corporativas e integração de sistemas.",
       portraitAlt: "Retrato ilustrado de Roberto Felix com blazer azul.",
@@ -87,7 +116,8 @@
       navAbout: "About",
       navProjects: "Projects",
       projectsPageTitle: "Projects — Roberto Felix",
-      projectsMetaDescription: "Explore NexoDesk and Roberto Felix's projects. Interfaces, web applications, and work in progress.",
+      projectsMetaDescription: "Explore NexoDesk and Vitrine, projects by Roberto Felix. Support, e-commerce, and management dashboards.",
+      projectsNavigation: "Explore projects",
       projectsEyebrow: "From idea to interface",
       projectsTitle: "Projects.",
       projectsIntro: "Applications I'm building and improving.",
@@ -130,6 +160,34 @@
       featureServiceText: "Attachments, parts, and services linked to each ticket, plus PDF work orders.",
       contributionTitle: "What I worked on",
       contributionText: "I customized the support center, refined the themes for better readability, and added language and appearance controls. I also prepared demonstration scenarios to explore the workflows and present the application.",
+      vitrineCategory: "Online store · Frontend",
+      vitrineTagline: "From the first choice to the work behind the store.",
+      vitrineSummary: "A fashion store with a catalog, shopping cart, and demo checkout. Behind the scenes, a dashboard for editing products and tracking orders.",
+      vitrineDiscoverLabel: "Explore the Vitrine project",
+      vitrineStatus: "Working demo",
+      vitrineGalleryLabel: "Vitrine screenshots",
+      vitrineDemoNote: "Actual screenshots of the demo, with fictional data and no real purchases or charges.",
+      vitrineScreenAdmin: "Management · Overview",
+      vitrineScreenStore: "Store · Essenciais collection",
+      vitrineScreenProduct: "Product · Colors and sizes",
+      vitrineScreenCheckout: "Checkout · Demo order",
+      vitrineScreenOrder: "Management · Order details",
+      vitrineScreenMobile: "Store · Mobile view",
+      vitrineScreenAdminAlt: "Vitrine admin dashboard, with simulated revenue, metrics, and a sales chart.",
+      vitrineScreenStoreAlt: "Vitrine homepage, featuring a fashion campaign and the Essenciais collection.",
+      vitrineScreenProductAlt: "Vitrine product page for the Camisa Linho Essencial, with an olive shirt photo and color and size options.",
+      vitrineScreenCheckoutAlt: "Vitrine checkout with fictional contact and delivery details and a summary of the selected items.",
+      vitrineScreenOrderAlt: "Vitrine order list with a sample order open, showing items, amounts, and status.",
+      vitrineScreenMobileAlt: "Vitrine homepage on a phone screen, with campaign photography and the collection introduction.",
+      vitrineShoppingTitle: "From selection to order",
+      vitrineShoppingText: "Search and filters, color and size selection, a persistent cart, and a checkout that simulates shipping and payment.",
+      vitrineCatalogTitle: "Behind the collection",
+      vitrineCatalogText: "Edit product names, descriptions, prices, and visibility, with changes reflected in the store.",
+      vitrineOrdersTitle: "A view of store activity",
+      vitrineOrdersText: "Metrics, a simulated sales chart, and order tracking that preserves the amounts from each demo purchase.",
+      vitrineInterfaceTitle: "From desktop to mobile",
+      vitrineInterfaceText: "Prominent photography, an editorial layout, and interfaces adapted for exploring the collection on different screens.",
+      vitrineContribution: "I developed the shopping experience and admin dashboard, connecting the catalog, cart, and orders. I worked on local persistence, validation, and adapting the interfaces to different screens.",
       backToPortfolio: "Back to portfolio",
       headline: "Software engineer at Angola Cables, focused on enterprise applications and systems integration.",
       portraitAlt: "Illustrated portrait of Roberto Felix wearing a blue blazer.",
@@ -200,58 +258,95 @@
 
   switcher.hidden = false;
 
-  const gallery = document.querySelector("[data-gallery]");
+  const galleries = [...document.querySelectorAll("[data-gallery]")];
   const viewer = document.querySelector(".gallery-viewer");
-  if (gallery && viewer && typeof viewer.showModal === "function") {
-    const thumbnails = [...gallery.querySelectorAll("[data-gallery-thumbnail]")];
-    const stage = gallery.querySelector("[data-gallery-open]");
-    const stageImage = gallery.querySelector("[data-gallery-image]");
-    const caption = gallery.querySelector("[data-gallery-caption]");
+  if (galleries.length && viewer && typeof viewer.showModal === "function") {
     const fullImage = viewer.querySelector("[data-gallery-full]");
     const viewerCaption = viewer.querySelector("[data-gallery-viewer-caption]");
-    let current = 0;
+    const viewerTitle = viewer.querySelector("[data-gallery-project-title]");
+    let activeGallery = null;
+    let opener = null;
 
-    function selectScreenshot(index) {
-      current = (index + thumbnails.length) % thumbnails.length;
-      const thumbnail = thumbnails[current];
+    function updateImage(image, thumbnail) {
       const content = translations[switcher.dataset.language];
-      stage.href = thumbnail.href;
-      [stageImage, fullImage].forEach(image => {
-        image.src = thumbnail.href;
-        image.dataset.i18nAlt = thumbnail.dataset.alt;
-        image.alt = content[thumbnail.dataset.alt];
-      });
-      [caption, viewerCaption].forEach(element => {
-        element.dataset.i18n = thumbnail.dataset.caption;
-        element.textContent = content[thumbnail.dataset.caption];
-      });
-      thumbnails.forEach((element, position) => {
-        if (position === current) element.setAttribute("aria-current", "true");
-        else element.removeAttribute("aria-current");
+      const preview = thumbnail.querySelector("img");
+      image.src = thumbnail.href;
+      image.dataset.i18nAlt = thumbnail.dataset.alt;
+      image.alt = content[thumbnail.dataset.alt];
+      ["width", "height"].forEach(dimension => {
+        const value = thumbnail.dataset[dimension] || preview?.getAttribute(dimension);
+        if (value) image.setAttribute(dimension, value);
+        else image.removeAttribute(dimension);
       });
     }
 
-    thumbnails.forEach((thumbnail, index) => {
-      thumbnail.addEventListener("click", event => {
-        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    function updateCaption(element, thumbnail) {
+      element.dataset.i18n = thumbnail.dataset.caption;
+      element.textContent = translations[switcher.dataset.language][thumbnail.dataset.caption];
+    }
+
+    function updateViewer() {
+      const thumbnail = activeGallery.thumbnails[activeGallery.current];
+      updateImage(fullImage, thumbnail);
+      updateCaption(viewerCaption, thumbnail);
+      if (viewerTitle) viewerTitle.textContent = activeGallery.element.dataset.galleryTitle;
+    }
+
+    function selectScreenshot(gallery, index) {
+      gallery.current = (index + gallery.thumbnails.length) % gallery.thumbnails.length;
+      const thumbnail = gallery.thumbnails[gallery.current];
+      gallery.stage.href = thumbnail.href;
+      updateImage(gallery.image, thumbnail);
+      updateCaption(gallery.caption, thumbnail);
+      gallery.thumbnails.forEach((element, position) => {
+        if (position === gallery.current) element.setAttribute("aria-current", "true");
+        else element.removeAttribute("aria-current");
+      });
+      if (activeGallery === gallery) updateViewer();
+    }
+
+    galleries.forEach(element => {
+      const gallery = {
+        element,
+        thumbnails: [...element.querySelectorAll("[data-gallery-thumbnail]")],
+        stage: element.querySelector("[data-gallery-open]"),
+        image: element.querySelector("[data-gallery-image]"),
+        caption: element.querySelector("[data-gallery-caption]"),
+        current: 0
+      };
+      if (!gallery.thumbnails.length || !gallery.stage || !gallery.image || !gallery.caption) return;
+
+      const selected = gallery.thumbnails.findIndex(thumbnail => thumbnail.getAttribute("aria-current") === "true");
+      selectScreenshot(gallery, Math.max(0, selected));
+      gallery.thumbnails.forEach((thumbnail, index) => {
+        thumbnail.addEventListener("click", event => {
+          if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          selectScreenshot(gallery, index);
+        });
+      });
+      gallery.stage.addEventListener("click", event => {
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
-        selectScreenshot(index);
+        activeGallery = gallery;
+        opener = event.currentTarget;
+        updateViewer();
+        viewer.showModal();
+        document.body.classList.add("viewer-open");
       });
     });
-    stage.addEventListener("click", event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      viewer.showModal();
-      document.body.classList.add("viewer-open");
-    });
     viewer.querySelector("[data-gallery-close]").addEventListener("click", () => viewer.close());
-    viewer.querySelector("[data-gallery-prev]").addEventListener("click", () => selectScreenshot(current - 1));
-    viewer.querySelector("[data-gallery-next]").addEventListener("click", () => selectScreenshot(current + 1));
+    viewer.querySelector("[data-gallery-prev]").addEventListener("click", () => {
+      if (activeGallery) selectScreenshot(activeGallery, activeGallery.current - 1);
+    });
+    viewer.querySelector("[data-gallery-next]").addEventListener("click", () => {
+      if (activeGallery) selectScreenshot(activeGallery, activeGallery.current + 1);
+    });
     viewer.addEventListener("keydown", event => {
-      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      if (!activeGallery || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
       if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
         event.preventDefault();
-        selectScreenshot(current + (event.key === "ArrowRight" ? 1 : -1));
+        selectScreenshot(activeGallery, activeGallery.current + (event.key === "ArrowRight" ? 1 : -1));
       }
     });
     viewer.addEventListener("click", event => {
@@ -261,6 +356,9 @@
     });
     viewer.addEventListener("close", () => {
       document.body.classList.remove("viewer-open");
+      activeGallery = null;
+      opener?.focus({ preventScroll: true });
+      opener = null;
     });
   }
 })();
