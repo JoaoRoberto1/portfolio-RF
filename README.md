@@ -29,7 +29,7 @@ não precisa instalar dependências nem executar um build.
   As superfícies claras continuam creme.
 - Rodapé com paisagem litorânea em azul, incluindo dunas, mar e farol,
   acompanhado do nome de Roberto Felix e do link para o LinkedIn.
-- Chamadas do NexoDesk e da Vitrine na página inicial e página `projetos.html`, com descrição,
+- Chamadas do NexoDesk, da Vitrine e da Reserva API na página inicial e página `projetos.html`, com descrição,
   tecnologias, funcionalidades e link para o repositório.
 - Galeria com cinco capturas reais do NexoDesk: painel claro e escuro, detalhe
   de atendimento, central pública e versão mobile. Os dados exibidos são fictícios.
@@ -41,6 +41,9 @@ não precisa instalar dependências nem executar um build.
   Os dados e as compras mostrados são demonstrativos.
 - Cada projeto mantém sua seleção de imagens. O visor ampliado identifica o projeto,
   respeita as dimensões de cada captura e devolve o foco ao fechar.
+- Apresentação da Reserva API como projeto backend, com três capturas reais do
+  Swagger, stack, regras de reserva, autenticação, testes e link para o repositório.
+  Os textos, as legendas e as informações de acessibilidade acompanham PT/EN.
 
 O símbolo do cabeçalho está em `assets/felix-symbol-blue.png`; o favicon está
 em `assets/favicon.png`. Ambos vêm do site da Felix Technology, conforme solicitado.
@@ -87,6 +90,25 @@ Foram verificados links, carregamento das imagens, galerias independentes,
 ampliação, navegação por teclado, retorno do foco, idioma persistido e acesso às
 imagens sem JavaScript, sem erros de JavaScript ou requisições com falha.
 
+A Reserva API aparece em `projetos.html#reserva-api`. Suas capturas em
+`assets/projects/reserva-api/` foram copiadas de `reserva-api/docs/images/`, sem
+alterar as imagens: visão geral do Swagger, resposta da consulta de recursos e
+resposta da consulta de disponibilidade. Os três arquivos WebP somam aproximadamente
+287 KB. São capturas da execução local, com dados de demonstração, e não exigem
+que a API ou o Docker estejam rodando para serem vistas no portfólio.
+
+A apresentação destaca NestJS, TypeScript, PostgreSQL, Prisma, Docker,
+autenticação JWT, documentação OpenAPI e a configuração de GitHub Actions.
+As evidências de teste são 38 testes unitários e 50 cenários de integração
+aprovados localmente. A capa enquadra o topo do Swagger; a galeria e a ampliação
+preservam a captura inteira. O acesso ao código aponta para o repositório,
+sem exigir uma demonstração hospedada.
+
+A inclusão da Reserva API foi conferida no Chromium em PT/EN, de 320 a 1440
+pixels: imagens e dimensões, galerias independentes dos três projetos, ampliação,
+navegação por teclado, retorno do foco, idioma persistido e acesso sem JavaScript.
+Não foram observados erros no navegador, requisições com falha ou rolagem horizontal.
+
 Para uma prévia local opcional, execute `python -m http.server 5500 --bind 127.0.0.1`
 na raiz e abra `http://127.0.0.1:5500/projetos.html`.
 
@@ -94,7 +116,8 @@ na raiz e abra `http://127.0.0.1:5500/projetos.html`.
 
 1. Construir as demais seções, uma por vez,
    conforme o conteúdo disponível.
-2. Revisar o conjunto e preparar a publicação.
+2. Revisar o conjunto localmente. Os projetos são apresentados por capturas e
+   repositórios, sem hospedagem ou deploy.
 
 A cada entrega: apresentar a prévia, ajustar com o usuário e aguardar antes de
 avançar. O fluxo de commits e pushes, sempre mediante pedido explícito do usuário,
