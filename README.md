@@ -26,12 +26,18 @@ não precisa instalar dependências nem executar um build.
   As superfícies claras continuam creme.
 - Rodapé com paisagem litorânea em azul, incluindo dunas, mar e farol,
   acompanhado do nome de Roberto Felix e do link para o LinkedIn.
-- Chamada do NexoDesk na página inicial e página `projetos.html`, com descrição,
+- Chamadas do NexoDesk e da Vitrine na página inicial e página `projetos.html`, com descrição,
   tecnologias, funcionalidades e link para o repositório.
 - Galeria com cinco capturas reais do NexoDesk: painel claro e escuro, detalhe
   de atendimento, central pública e versão mobile. Os dados exibidos são fictícios.
   As miniaturas alternam a imagem; a ampliação permite navegar pelos botões ou
   pelas setas do teclado e fechar com Escape. Textos e legendas acompanham PT/EN.
+- Galeria da Vitrine com seis capturas reais: visão geral do painel, loja,
+  detalhe de produto, checkout, gestão de pedido e loja no celular. A apresentação
+  inclui funcionalidades, tecnologias, contribuição e link para o repositório.
+  Os dados e as compras mostrados são demonstrativos.
+- Cada projeto mantém sua seleção de imagens. O visor ampliado identifica o projeto,
+  respeita as dimensões de cada captura e devolve o foco ao fechar.
 
 O símbolo do cabeçalho está em `assets/felix-symbol-blue.png`; o favicon está
 em `assets/favicon.png`. Ambos vêm do site da Felix Technology, conforme solicitado.
@@ -46,6 +52,7 @@ Os textos, a logo e a ilustração pessoal da referência não foram incorporado
 
 As traduções ficam no objeto `translations` em `script.js`. Ao editar um texto,
 atualize as versões `pt` e `en` e o conteúdo inicial em português no `index.html`.
+Para os projetos, atualize também o conteúdo inicial em `projetos.html`.
 Os atributos `data-i18n` ligam cada elemento à sua tradução. Sem JavaScript,
 o conteúdo permanece disponível em português e o seletor fica oculto.
 
@@ -59,6 +66,20 @@ As capturas em `assets/projects/nexodesk/` foram feitas no NexoDesk local, com
 cenários de demonstração, e otimizadas em WebP. Não dependem de um servidor do
 NexoDesk para serem exibidas. As cinco imagens somam aproximadamente 597 KB.
 Sem JavaScript, os links continuam abrindo as imagens originais.
+
+As seis capturas em `assets/projects/vitrine/` foram feitas na aplicação local
+em um navegador isolado, com pedidos e dados fictícios. São cinco telas de
+1600 × 1000 pixels e uma de 390 × 844 pixels, otimizadas em WebP. Juntas somam
+aproximadamente 480 KB e também funcionam sem o servidor da Vitrine.
+
+A Vitrine aparece em `projetos.html#vitrine`, com textos e informações de
+acessibilidade em português e inglês. A apresentação identifica o projeto como
+demonstração frontend, com persistência local e checkout simulado.
+
+A inclusão foi conferida no Chromium em português e inglês, de 320 a 1920 pixels.
+Foram verificados links, carregamento das imagens, galerias independentes,
+ampliação, navegação por teclado, retorno do foco, idioma persistido e acesso às
+imagens sem JavaScript, sem erros de JavaScript ou requisições com falha.
 
 Para uma prévia local opcional, execute `python -m http.server 5500 --bind 127.0.0.1`
 na raiz e abra `http://127.0.0.1:5500/projetos.html`.
